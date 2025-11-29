@@ -1,0 +1,17 @@
+campaign_id,event_type,page_views,session_duration,bounce_rate,conversion_events,date
+C_PPC_001,Campaign Engagement,1805,188,0.37,31,2025-04-01
+C_SOC_005,Campaign Engagement,1222,251,0.32,24,2025-04-08
+C_PPC_015,Campaign Engagement,1349,177,0.32,24,2025-04-15
+C_DIS_012,Campaign Engagement,997,131,0.28,25,2025-04-22
+C_SOC_010,Campaign Engagement,1644,140,0.47,10,2025-04-29
+C_DIS_011,Campaign Engagement,1118,143,0.37,23,2025-05-06
+C_DIS_014,Campaign Engagement,1860,194,0.33,31,2025-05-13
+C_DIS_002,Campaign Engagement,1358,124,0.4,8,2025-05-20
+C_SOC_008,Campaign Engagement,818,260,0.27,28,2025-04-01
+C_DIS_020,Campaign Engagement,828,268,0.4,8,2025-04-08
+C_PPC_015,Campaign Engagement,1726,209,0.36,28,2025-04-15
+C_SOC_005,Campaign Engagement,1916,280,0.34,32,2025-04-22
+C_PPC_001,Campaign Engagement,1105,195,0.29,29,2025-04-29
+C_SOC_010,Campaign Engagement,1579,159,0.46,8,2025-05-06
+C_DIS_012,Campaign Engagement,826,134,0.2,17,2025-05-13
+C_SOC_005,Campaign Engagement,1140,108,0.25,15,2025-05-20 

@@ -1,0 +1,501 @@
+lead_id,campaign_id,source,created_date,status,value,industry,Last Name,Company
+L0001,C_PPC_001,Google Ads,5/16/2024,Open,46285,Retail,LeadL0001,Retail Inc.
+L0002,C_SOC_005,Facebook,5/24/2024,Converted,29800,Finance,LeadL0002,Finance Inc.
+L0003,C_PPC_015,Google Ads,5/12/2024,Lost,34521,Technology,LeadL0003,Technology Inc.
+L0004,C_DIS_012,Facebook,5/18/2024,Qualified,30242,Finance,LeadL0004,Finance Inc.
+L0005,C_SOC_010,Facebook,4/9/2024,Qualified,45298,Healthcare,LeadL0005,Healthcare Inc.
+L0006,C_PPC_001,Google Ads,4/9/2024,Qualified,46674,Retail,LeadL0006,Retail Inc.
+L0007,C_DIS_011,Google Ads,4/28/2024,Qualified,31551,Finance,LeadL0007,Finance Inc.
+L0008,C_DIS_011,LinkedIn,4/27/2024,Qualified,1692,Technology,LeadL0008,Technology Inc.
+L0009,C_DIS_014,Facebook,4/4/2024,Converted,24332,Technology,LeadL0009,Technology Inc.
+L0010,C_DIS_002,Facebook,4/18/2024,Qualified,20216,Finance,LeadL0010,Finance Inc.
+L0011,C_DIS_020,LinkedIn,4/17/2024,Converted,3382,Retail,LeadL0011,Retail Inc.
+L0012,C_DIS_012,Google Ads,4/7/2024,Qualified,31111,Healthcare,LeadL0012,Healthcare Inc.
+L0013,C_PPC_015,Facebook,4/6/2024,Converted,43338,Finance,LeadL0013,Finance Inc.
+L0014,C_SOC_016,Google Ads,5/13/2024,Converted,37114,Healthcare,LeadL0014,Healthcare Inc.
+L0015,C_SOC_005,LinkedIn,5/11/2024,Lost,27523,Finance,LeadL0015,Finance Inc.
+L0016,C_PPC_015,Facebook,4/7/2024,Open,4203,Finance,LeadL0016,Finance Inc.
+L0017,C_SOC_005,LinkedIn,5/20/2024,Qualified,16058,Technology,LeadL0017,Technology Inc.
+L0018,C_DIS_002,LinkedIn,5/13/2024,Converted,26666,Technology,LeadL0018,Technology Inc.
+L0019,C_DIS_012,Facebook,4/12/2024,Qualified,4747,Technology,LeadL0019,Technology Inc.
+L0020,C_SOC_010,Facebook,5/22/2024,Open,12021,Retail,LeadL0020,Retail Inc.
+L0021,C_DIS_011,Facebook,4/13/2024,Qualified,24919,Finance,LeadL0021,Finance Inc.
+L0022,C_PPC_001,LinkedIn,4/23/2024,Qualified,11717,Healthcare,LeadL0022,Healthcare Inc.
+L0023,C_PPC_004,Facebook,5/6/2024,Converted,35416,Finance,LeadL0023,Finance Inc.
+L0024,C_SOC_008,LinkedIn,5/23/2024,Qualified,32442,Technology,LeadL0024,Technology Inc.
+L0025,C_PPC_015,LinkedIn,4/18/2024,Qualified,35336,Finance,LeadL0025,Finance Inc.
+L0026,C_DIS_002,LinkedIn,4/11/2024,Open,2836,Finance,LeadL0026,Finance Inc.
+L0027,C_DIS_006,Facebook,5/9/2024,Lost,38444,Technology,LeadL0027,Technology Inc.
+L0028,C_SOC_016,Google Ads,4/17/2024,Qualified,48565,Technology,LeadL0028,Technology Inc.
+L0029,C_DIS_011,LinkedIn,5/3/2024,Open,1686,Technology,LeadL0029,Technology Inc.
+L0030,C_DIS_011,LinkedIn,5/23/2024,Converted,34084,Retail,LeadL0030,Retail Inc.
+L0031,C_SOC_018,Facebook,4/25/2024,Open,25724,Technology,LeadL0031,Technology Inc.
+L0032,C_SOC_018,Google Ads,5/23/2024,Qualified,34348,Technology,LeadL0032,Technology Inc.
+L0033,C_SOC_003,LinkedIn,5/26/2024,Open,5455,Finance,LeadL0033,Finance Inc.
+L0034,C_SOC_005,LinkedIn,5/5/2024,Converted,36474,Retail,LeadL0034,Retail Inc.
+L0035,C_SOC_018,Google Ads,4/15/2024,Converted,16750,Finance,LeadL0035,Finance Inc.
+L0036,C_DIS_002,Facebook,4/11/2024,Lost,8060,Healthcare,LeadL0036,Healthcare Inc.
+L0037,C_PPC_017,Google Ads,4/23/2024,Lost,9202,Healthcare,LeadL0037,Healthcare Inc.
+L0038,C_PPC_015,Google Ads,5/27/2024,Qualified,25152,Healthcare,LeadL0038,Healthcare Inc.
+L0039,C_SOC_005,Facebook,5/9/2024,Converted,40113,Finance,LeadL0039,Finance Inc.
+L0040,C_DIS_014,Facebook,4/14/2024,Lost,32168,Healthcare,LeadL0040,Healthcare Inc.
+L0041,C_DIS_007,Facebook,4/6/2024,Qualified,8465,Finance,LeadL0041,Finance Inc.
+L0042,C_PPC_015,Google Ads,4/2/2024,Qualified,39222,Retail,LeadL0042,Retail Inc.
+L0043,C_SOC_010,LinkedIn,5/7/2024,Qualified,20806,Retail,LeadL0043,Retail Inc.
+L0044,C_SOC_003,Google Ads,4/9/2024,Converted,8901,Technology,LeadL0044,Technology Inc.
+L0045,C_SOC_016,LinkedIn,4/10/2024,Converted,45335,Finance,LeadL0045,Finance Inc.
+L0046,C_SOC_008,LinkedIn,4/10/2024,Open,40306,Healthcare,LeadL0046,Healthcare Inc.
+L0047,C_DIS_014,Facebook,4/24/2024,Open,14950,Retail,LeadL0047,Retail Inc.
+L0048,C_SOC_003,LinkedIn,5/10/2024,Open,35648,Retail,LeadL0048,Retail Inc.
+L0049,C_SOC_005,Facebook,5/11/2024,Open,16203,Finance,LeadL0049,Finance Inc.
+L0050,C_SOC_008,Facebook,5/9/2024,Converted,35052,Healthcare,LeadL0050,Healthcare Inc.
+L0051,C_PPC_015,Facebook,5/6/2024,Open,5959,Healthcare,LeadL0051,Healthcare Inc.
+L0052,C_PPC_001,Facebook,5/25/2024,Converted,19384,Finance,LeadL0052,Finance Inc.
+L0053,C_SOC_016,Google Ads,5/14/2024,Open,2248,Technology,LeadL0053,Technology Inc.
+L0054,C_DIS_007,LinkedIn,5/2/2024,Open,30674,Healthcare,LeadL0054,Healthcare Inc.
+L0055,C_DIS_012,Google Ads,4/29/2024,Converted,47417,Finance,LeadL0055,Finance Inc.
+L0056,C_PPC_013,Google Ads,4/29/2024,Converted,39445,Finance,LeadL0056,Finance Inc.
+L0057,C_DIS_012,Facebook,5/18/2024,Open,1852,Healthcare,LeadL0057,Healthcare Inc.
+L0058,C_DIS_011,Facebook,5/8/2024,Open,46525,Technology,LeadL0058,Technology Inc.
+L0059,C_PPC_009,Google Ads,4/14/2024,Converted,25752,Finance,LeadL0059,Finance Inc.
+L0060,C_DIS_007,LinkedIn,5/17/2024,Lost,12888,Healthcare,LeadL0060,Healthcare Inc.
+L0061,C_DIS_014,Facebook,4/15/2024,Converted,49620,Finance,LeadL0061,Finance Inc.
+L0062,C_PPC_004,Facebook,4/22/2024,Qualified,11489,Technology,LeadL0062,Technology Inc.
+L0063,C_DIS_020,LinkedIn,4/11/2024,Open,33554,Technology,LeadL0063,Technology Inc.
+L0064,C_PPC_004,Facebook,4/25/2024,Converted,26422,Healthcare,LeadL0064,Healthcare Inc.
+L0065,C_DIS_014,Facebook,4/15/2024,Open,4316,Technology,LeadL0065,Technology Inc.
+L0066,C_PPC_001,LinkedIn,4/2/2024,Converted,5912,Healthcare,LeadL0066,Healthcare Inc.
+L0067,C_SOC_003,LinkedIn,4/11/2024,Lost,2672,Technology,LeadL0067,Technology Inc.
+L0068,C_DIS_002,LinkedIn,4/26/2024,Converted,47751,Retail,LeadL0068,Retail Inc.
+L0069,C_SOC_010,Google Ads,5/1/2024,Qualified,41211,Technology,LeadL0069,Technology Inc.
+L0070,C_DIS_012,Facebook,5/21/2024,Converted,12858,Retail,LeadL0070,Retail Inc.
+L0071,C_DIS_014,Google Ads,5/13/2024,Qualified,38184,Retail,LeadL0071,Retail Inc.
+L0072,C_PPC_004,Facebook,4/30/2024,Qualified,2783,Technology,LeadL0072,Technology Inc.
+L0073,C_DIS_012,LinkedIn,5/24/2024,Qualified,7226,Technology,LeadL0073,Technology Inc.
+L0074,C_DIS_006,Facebook,4/18/2024,Open,28631,Retail,LeadL0074,Retail Inc.
+L0075,C_PPC_017,Facebook,4/1/2024,Qualified,32647,Technology,LeadL0075,Technology Inc.
+L0076,C_DIS_020,Google Ads,4/28/2024,Qualified,14926,Retail,LeadL0076,Retail Inc.
+L0077,C_SOC_010,Google Ads,5/8/2024,Converted,34897,Finance,LeadL0077,Finance Inc.
+L0078,C_PPC_001,Google Ads,4/22/2024,Qualified,33628,Healthcare,LeadL0078,Healthcare Inc.
+L0079,C_DIS_006,LinkedIn,4/12/2024,Open,7264,Healthcare,LeadL0079,Healthcare Inc.
+L0080,C_SOC_010,Google Ads,5/23/2024,Converted,7766,Technology,LeadL0080,Technology Inc.
+L0081,C_SOC_005,LinkedIn,4/3/2024,Qualified,22105,Healthcare,LeadL0081,Healthcare Inc.
+L0082,C_DIS_020,LinkedIn,5/20/2024,Lost,20126,Technology,LeadL0082,Technology Inc.
+L0083,C_DIS_002,Facebook,5/19/2024,Qualified,46318,Healthcare,LeadL0083,Healthcare Inc.
+L0084,C_SOC_019,Google Ads,5/19/2024,Qualified,48040,Finance,LeadL0084,Finance Inc.
+L0085,C_DIS_014,Google Ads,4/8/2024,Converted,13633,Technology,LeadL0085,Technology Inc.
+L0086,C_DIS_020,Google Ads,5/27/2024,Qualified,47172,Healthcare,LeadL0086,Healthcare Inc.
+L0087,C_DIS_014,LinkedIn,5/22/2024,Qualified,16375,Finance,LeadL0087,Finance Inc.
+L0088,C_PPC_004,Facebook,5/17/2024,Open,42341,Technology,LeadL0088,Technology Inc.
+L0089,C_DIS_012,Facebook,5/5/2024,Converted,3071,Technology,LeadL0089,Technology Inc.
+L0090,C_SOC_018,Facebook,4/29/2024,Converted,47059,Healthcare,LeadL0090,Healthcare Inc.
+L0091,C_SOC_018,LinkedIn,5/11/2024,Converted,48569,Retail,LeadL0091,Retail Inc.
+L0092,C_SOC_019,LinkedIn,4/21/2024,Open,22101,Retail,LeadL0092,Retail Inc.
+L0093,C_PPC_013,Facebook,4/4/2024,Open,35231,Technology,LeadL0093,Technology Inc.
+L0094,C_SOC_008,Facebook,4/3/2024,Open,23508,Finance,LeadL0094,Finance Inc.
+L0095,C_PPC_001,Facebook,5/18/2024,Converted,29031,Healthcare,LeadL0095,Healthcare Inc.
+L0096,C_DIS_011,LinkedIn,5/7/2024,Qualified,25524,Finance,LeadL0096,Finance Inc.
+L0097,C_DIS_006,Google Ads,4/18/2024,Qualified,29983,Healthcare,LeadL0097,Healthcare Inc.
+L0098,C_SOC_016,Google Ads,5/19/2024,Open,36523,Healthcare,LeadL0098,Healthcare Inc.
+L0099,C_PPC_009,Facebook,4/6/2024,Lost,15291,Retail,LeadL0099,Retail Inc.
+L0100,C_PPC_017,Facebook,5/4/2024,Open,21695,Technology,LeadL0100,Technology Inc.
+L0101,C_DIS_006,Google Ads,4/22/2024,Lost,20359,Finance,LeadL0101,Finance Inc.
+L0102,C_SOC_010,LinkedIn,4/14/2024,Open,48041,Technology,LeadL0102,Technology Inc.
+L0103,C_DIS_014,Google Ads,4/13/2024,Converted,13479,Technology,LeadL0103,Technology Inc.
+L0104,C_DIS_002,Facebook,4/25/2024,Qualified,36029,Technology,LeadL0104,Technology Inc.
+L0105,C_PPC_015,LinkedIn,5/19/2024,Qualified,30319,Retail,LeadL0105,Retail Inc.
+L0106,C_SOC_003,LinkedIn,4/21/2024,Converted,18676,Technology,LeadL0106,Technology Inc.
+L0107,C_DIS_011,LinkedIn,4/14/2024,Converted,43468,Retail,LeadL0107,Retail Inc.
+L0108,C_PPC_017,Facebook,5/12/2024,Qualified,18279,Healthcare,LeadL0108,Healthcare Inc.
+L0109,C_DIS_014,Facebook,5/7/2024,Qualified,12593,Healthcare,LeadL0109,Healthcare Inc.
+L0110,C_PPC_001,Google Ads,5/18/2024,Qualified,31200,Retail,LeadL0110,Retail Inc.
+L0111,C_PPC_013,LinkedIn,5/20/2024,Open,42373,Healthcare,LeadL0111,Healthcare Inc.
+L0112,C_PPC_015,Google Ads,5/18/2024,Qualified,29220,Healthcare,LeadL0112,Healthcare Inc.
+L0113,C_PPC_001,Facebook,5/20/2024,Qualified,38496,Retail,LeadL0113,Retail Inc.
+L0114,C_DIS_012,Facebook,4/15/2024,Open,33874,Retail,LeadL0114,Retail Inc.
+L0115,C_PPC_009,Facebook,5/9/2024,Open,15813,Retail,LeadL0115,Retail Inc.
+L0116,C_DIS_014,LinkedIn,5/12/2024,Qualified,3941,Healthcare,LeadL0116,Healthcare Inc.
+L0117,C_SOC_018,LinkedIn,4/3/2024,Qualified,34585,Healthcare,LeadL0117,Healthcare Inc.
+L0118,C_SOC_010,LinkedIn,5/3/2024,Qualified,23247,Healthcare,LeadL0118,Healthcare Inc.
+L0119,C_DIS_012,Facebook,5/6/2024,Qualified,9373,Retail,LeadL0119,Retail Inc.
+L0120,C_SOC_019,Facebook,5/18/2024,Qualified,21826,Healthcare,LeadL0120,Healthcare Inc.
+L0121,C_SOC_005,Google Ads,4/12/2024,Open,13136,Technology,LeadL0121,Technology Inc.
+L0122,C_SOC_016,Google Ads,4/11/2024,Qualified,8696,Finance,LeadL0122,Finance Inc.
+L0123,C_SOC_010,Google Ads,4/4/2024,Open,2040,Technology,LeadL0123,Technology Inc.
+L0124,C_DIS_002,Google Ads,4/25/2024,Qualified,17126,Healthcare,LeadL0124,Healthcare Inc.
+L0125,C_PPC_013,Google Ads,4/25/2024,Qualified,9043,Technology,LeadL0125,Technology Inc.
+L0126,C_DIS_002,LinkedIn,5/18/2024,Qualified,1959,Healthcare,LeadL0126,Healthcare Inc.
+L0127,C_DIS_006,LinkedIn,5/4/2024,Qualified,10053,Healthcare,LeadL0127,Healthcare Inc.
+L0128,C_PPC_017,Facebook,4/16/2024,Qualified,12217,Retail,LeadL0128,Retail Inc.
+L0129,C_SOC_018,Facebook,5/24/2024,Qualified,7334,Retail,LeadL0129,Retail Inc.
+L0130,C_PPC_017,Facebook,5/9/2024,Lost,25843,Healthcare,LeadL0130,Healthcare Inc.
+L0131,C_SOC_018,Facebook,5/12/2024,Converted,13353,Healthcare,LeadL0131,Healthcare Inc.
+L0132,C_DIS_007,Facebook,4/29/2024,Qualified,47078,Technology,LeadL0132,Technology Inc.
+L0133,C_PPC_015,Google Ads,4/22/2024,Lost,28158,Retail,LeadL0133,Retail Inc.
+L0134,C_DIS_020,Google Ads,4/17/2024,Qualified,40989,Finance,LeadL0134,Finance Inc.
+L0135,C_DIS_007,LinkedIn,4/15/2024,Lost,9554,Technology,LeadL0135,Technology Inc.
+L0136,C_DIS_007,LinkedIn,4/19/2024,Open,6703,Healthcare,LeadL0136,Healthcare Inc.
+L0137,C_DIS_002,Facebook,4/28/2024,Lost,29049,Healthcare,LeadL0137,Healthcare Inc.
+L0138,C_DIS_012,Google Ads,4/14/2024,Qualified,30305,Retail,LeadL0138,Retail Inc.
+L0139,C_PPC_004,LinkedIn,4/22/2024,Qualified,13260,Healthcare,LeadL0139,Healthcare Inc.
+L0140,C_PPC_017,LinkedIn,5/23/2024,Open,13612,Technology,LeadL0140,Technology Inc.
+L0141,C_SOC_019,Facebook,5/22/2024,Qualified,30712,Technology,LeadL0141,Technology Inc.
+L0142,C_SOC_003,Facebook,5/12/2024,Qualified,33439,Retail,LeadL0142,Retail Inc.
+L0143,C_DIS_012,Google Ads,4/18/2024,Qualified,34811,Retail,LeadL0143,Retail Inc.
+L0144,C_DIS_020,LinkedIn,4/16/2024,Converted,46676,Healthcare,LeadL0144,Healthcare Inc.
+L0145,C_DIS_020,Facebook,4/15/2024,Converted,47479,Healthcare,LeadL0145,Healthcare Inc.
+L0146,C_PPC_013,Google Ads,5/24/2024,Converted,18831,Healthcare,LeadL0146,Healthcare Inc.
+L0147,C_PPC_017,Google Ads,4/17/2024,Converted,36018,Finance,LeadL0147,Finance Inc.
+L0148,C_DIS_012,Google Ads,5/7/2024,Qualified,17066,Healthcare,LeadL0148,Healthcare Inc.
+L0149,C_SOC_019,Google Ads,5/22/2024,Qualified,11735,Technology,LeadL0149,Technology Inc.
+L0150,C_PPC_013,Facebook,5/9/2024,Lost,48969,Retail,LeadL0150,Retail Inc.
+L0151,C_DIS_002,Facebook,4/25/2024,Lost,41279,Retail,LeadL0151,Retail Inc.
+L0152,C_DIS_020,Facebook,5/9/2024,Converted,5908,Finance,LeadL0152,Finance Inc.
+L0153,C_PPC_009,Facebook,4/16/2024,Qualified,15239,Technology,LeadL0153,Technology Inc.
+L0154,C_PPC_015,Facebook,4/30/2024,Qualified,21500,Healthcare,LeadL0154,Healthcare Inc.
+L0155,C_SOC_010,LinkedIn,5/1/2024,Converted,47685,Retail,LeadL0155,Retail Inc.
+L0156,C_DIS_006,LinkedIn,4/12/2024,Converted,27471,Finance,LeadL0156,Finance Inc.
+L0157,C_PPC_004,Facebook,5/19/2024,Open,45823,Technology,LeadL0157,Technology Inc.
+L0158,C_DIS_007,LinkedIn,4/29/2024,Open,1124,Technology,LeadL0158,Technology Inc.
+L0159,C_DIS_012,LinkedIn,5/25/2024,Open,46144,Finance,LeadL0159,Finance Inc.
+L0160,C_SOC_003,LinkedIn,4/19/2024,Converted,34506,Retail,LeadL0160,Retail Inc.
+L0161,C_DIS_011,Facebook,4/18/2024,Open,39137,Healthcare,LeadL0161,Healthcare Inc.
+L0162,C_SOC_016,Facebook,5/25/2024,Qualified,4957,Retail,LeadL0162,Retail Inc.
+L0163,C_PPC_015,Facebook,5/5/2024,Lost,17357,Healthcare,LeadL0163,Healthcare Inc.
+L0164,C_DIS_006,LinkedIn,4/19/2024,Lost,28335,Finance,LeadL0164,Finance Inc.
+L0165,C_SOC_008,LinkedIn,4/7/2024,Qualified,43690,Healthcare,LeadL0165,Healthcare Inc.
+L0166,C_SOC_010,Google Ads,4/17/2024,Lost,37832,Technology,LeadL0166,Technology Inc.
+L0167,C_PPC_009,Facebook,4/21/2024,Converted,21889,Retail,LeadL0167,Retail Inc.
+L0168,C_DIS_012,LinkedIn,4/15/2024,Open,37371,Technology,LeadL0168,Technology Inc.
+L0169,C_PPC_009,LinkedIn,4/23/2024,Open,17802,Retail,LeadL0169,Retail Inc.
+L0170,C_SOC_003,Google Ads,5/24/2024,Qualified,2774,Finance,LeadL0170,Finance Inc.
+L0171,C_PPC_004,Facebook,5/10/2024,Qualified,1642,Finance,LeadL0171,Finance Inc.
+L0172,C_SOC_019,Google Ads,4/16/2024,Open,21352,Healthcare,LeadL0172,Healthcare Inc.
+L0173,C_DIS_011,Google Ads,4/3/2024,Qualified,7639,Finance,LeadL0173,Finance Inc.
+L0174,C_PPC_004,Facebook,4/27/2024,Converted,40858,Retail,LeadL0174,Retail Inc.
+L0175,C_PPC_013,Google Ads,4/26/2024,Qualified,48151,Retail,LeadL0175,Retail Inc.
+L0176,C_SOC_005,Google Ads,4/11/2024,Qualified,8135,Retail,LeadL0176,Retail Inc.
+L0177,C_PPC_017,LinkedIn,5/24/2024,Converted,42772,Healthcare,LeadL0177,Healthcare Inc.
+L0178,C_DIS_011,LinkedIn,5/24/2024,Open,24359,Retail,LeadL0178,Retail Inc.
+L0179,C_DIS_014,Facebook,4/20/2024,Qualified,1228,Technology,LeadL0179,Technology Inc.
+L0180,C_PPC_009,LinkedIn,4/3/2024,Qualified,35802,Healthcare,LeadL0180,Healthcare Inc.
+L0181,C_SOC_018,LinkedIn,5/21/2024,Qualified,11032,Retail,LeadL0181,Retail Inc.
+L0182,C_PPC_001,LinkedIn,4/27/2024,Converted,26061,Technology,LeadL0182,Technology Inc.
+L0183,C_SOC_010,LinkedIn,4/8/2024,Converted,9332,Finance,LeadL0183,Finance Inc.
+L0184,C_PPC_013,Facebook,4/6/2024,Qualified,47954,Healthcare,LeadL0184,Healthcare Inc.
+L0185,C_DIS_002,LinkedIn,4/1/2024,Converted,33156,Technology,LeadL0185,Technology Inc.
+L0186,C_DIS_020,LinkedIn,5/6/2024,Qualified,1411,Retail,LeadL0186,Retail Inc.
+L0187,C_SOC_005,Google Ads,5/19/2024,Converted,48830,Technology,LeadL0187,Technology Inc.
+L0188,C_PPC_017,Google Ads,5/14/2024,Qualified,44293,Healthcare,LeadL0188,Healthcare Inc.
+L0189,C_SOC_018,LinkedIn,5/26/2024,Qualified,26805,Healthcare,LeadL0189,Healthcare Inc.
+L0190,C_DIS_012,Google Ads,4/26/2024,Qualified,20559,Retail,LeadL0190,Retail Inc.
+L0191,C_SOC_005,Google Ads,4/18/2024,Open,12118,Healthcare,LeadL0191,Healthcare Inc.
+L0192,C_SOC_016,Facebook,5/2/2024,Converted,33264,Retail,LeadL0192,Retail Inc.
+L0193,C_DIS_012,Google Ads,4/17/2024,Open,1222,Retail,LeadL0193,Retail Inc.
+L0194,C_PPC_004,LinkedIn,4/25/2024,Open,18955,Finance,LeadL0194,Finance Inc.
+L0195,C_SOC_003,LinkedIn,4/16/2024,Converted,44997,Retail,LeadL0195,Retail Inc.
+L0196,C_SOC_018,LinkedIn,5/19/2024,Qualified,21408,Technology,LeadL0196,Technology Inc.
+L0197,C_PPC_015,Google Ads,5/10/2024,Converted,5002,Retail,LeadL0197,Retail Inc.
+L0198,C_PPC_004,Facebook,4/26/2024,Converted,26023,Technology,LeadL0198,Technology Inc.
+L0199,C_DIS_012,LinkedIn,5/11/2024,Qualified,48332,Healthcare,LeadL0199,Healthcare Inc.
+L0200,C_DIS_012,LinkedIn,5/26/2024,Qualified,38046,Technology,LeadL0200,Technology Inc.
+L0201,C_DIS_014,Facebook,5/9/2024,Converted,47502,Retail,LeadL0201,Retail Inc.
+L0202,C_PPC_017,LinkedIn,5/17/2024,Qualified,8868,Technology,LeadL0202,Technology Inc.
+L0203,C_PPC_009,LinkedIn,4/16/2024,Qualified,30175,Healthcare,LeadL0203,Healthcare Inc.
+L0204,C_SOC_008,LinkedIn,4/25/2024,Open,3520,Finance,LeadL0204,Finance Inc.
+L0205,C_DIS_007,Facebook,4/16/2024,Qualified,18332,Healthcare,LeadL0205,Healthcare Inc.
+L0206,C_SOC_005,Facebook,4/8/2024,Converted,1770,Technology,LeadL0206,Technology Inc.
+L0207,C_SOC_010,Google Ads,4/1/2024,Qualified,24953,Technology,LeadL0207,Technology Inc.
+L0208,C_DIS_011,LinkedIn,4/22/2024,Converted,7908,Finance,LeadL0208,Finance Inc.
+L0209,C_PPC_001,Facebook,4/17/2024,Qualified,17100,Technology,LeadL0209,Technology Inc.
+L0210,C_DIS_002,Google Ads,4/27/2024,Qualified,30350,Retail,LeadL0210,Retail Inc.
+L0211,C_DIS_020,Facebook,5/14/2024,Converted,17045,Finance,LeadL0211,Finance Inc.
+L0212,C_DIS_012,LinkedIn,5/11/2024,Converted,14224,Technology,LeadL0212,Technology Inc.
+L0213,C_SOC_018,Facebook,5/2/2024,Qualified,2111,Healthcare,LeadL0213,Healthcare Inc.
+L0214,C_SOC_003,Facebook,4/25/2024,Converted,1189,Healthcare,LeadL0214,Healthcare Inc.
+L0215,C_SOC_003,LinkedIn,4/18/2024,Qualified,38706,Technology,LeadL0215,Technology Inc.
+L0216,C_DIS_006,Facebook,4/6/2024,Lost,32102,Finance,LeadL0216,Finance Inc.
+L0217,C_DIS_012,Facebook,5/22/2024,Lost,8837,Healthcare,LeadL0217,Healthcare Inc.
+L0218,C_DIS_020,LinkedIn,4/11/2024,Qualified,37988,Healthcare,LeadL0218,Healthcare Inc.
+L0219,C_PPC_017,Google Ads,5/2/2024,Converted,44825,Technology,LeadL0219,Technology Inc.
+L0220,C_PPC_013,LinkedIn,5/23/2024,Qualified,6112,Healthcare,LeadL0220,Healthcare Inc.
+L0221,C_SOC_008,Google Ads,5/2/2024,Qualified,21171,Technology,LeadL0221,Technology Inc.
+L0222,C_SOC_008,Facebook,4/1/2024,Open,35535,Technology,LeadL0222,Technology Inc.
+L0223,C_DIS_012,Facebook,5/19/2024,Lost,26873,Retail,LeadL0223,Retail Inc.
+L0224,C_PPC_017,Google Ads,5/7/2024,Converted,26577,Technology,LeadL0224,Technology Inc.
+L0225,C_PPC_015,LinkedIn,5/24/2024,Converted,48642,Retail,LeadL0225,Retail Inc.
+L0226,C_PPC_015,Google Ads,5/9/2024,Converted,8280,Finance,LeadL0226,Finance Inc.
+L0227,C_SOC_008,LinkedIn,4/20/2024,Qualified,13810,Finance,LeadL0227,Finance Inc.
+L0228,C_SOC_018,LinkedIn,5/14/2024,Qualified,41940,Healthcare,LeadL0228,Healthcare Inc.
+L0229,C_SOC_018,LinkedIn,5/24/2024,Qualified,13920,Retail,LeadL0229,Retail Inc.
+L0230,C_SOC_003,LinkedIn,4/24/2024,Lost,6911,Finance,LeadL0230,Finance Inc.
+L0231,C_DIS_020,Google Ads,4/18/2024,Qualified,19598,Healthcare,LeadL0231,Healthcare Inc.
+L0232,C_PPC_001,LinkedIn,5/20/2024,Open,30115,Technology,LeadL0232,Technology Inc.
+L0233,C_DIS_006,LinkedIn,4/29/2024,Qualified,28182,Retail,LeadL0233,Retail Inc.
+L0234,C_PPC_004,Google Ads,4/25/2024,Converted,41487,Finance,LeadL0234,Finance Inc.
+L0235,C_SOC_019,Google Ads,4/3/2024,Qualified,18675,Retail,LeadL0235,Retail Inc.
+L0236,C_DIS_007,LinkedIn,5/14/2024,Converted,5730,Technology,LeadL0236,Technology Inc.
+L0237,C_SOC_018,Facebook,4/27/2024,Lost,2375,Finance,LeadL0237,Finance Inc.
+L0238,C_DIS_020,Facebook,4/22/2024,Open,14989,Retail,LeadL0238,Retail Inc.
+L0239,C_DIS_006,Facebook,5/7/2024,Converted,40816,Healthcare,LeadL0239,Healthcare Inc.
+L0240,C_SOC_005,LinkedIn,5/20/2024,Qualified,41251,Healthcare,LeadL0240,Healthcare Inc.
+L0241,C_PPC_015,Facebook,4/16/2024,Qualified,25992,Technology,LeadL0241,Technology Inc.
+L0242,C_PPC_004,Facebook,5/16/2024,Open,15902,Technology,LeadL0242,Technology Inc.
+L0243,C_SOC_010,Facebook,5/22/2024,Open,23139,Technology,LeadL0243,Technology Inc.
+L0244,C_SOC_018,LinkedIn,4/18/2024,Open,47447,Healthcare,LeadL0244,Healthcare Inc.
+L0245,C_SOC_018,Facebook,4/8/2024,Converted,48520,Technology,LeadL0245,Technology Inc.
+L0246,C_DIS_002,LinkedIn,4/22/2024,Open,14638,Healthcare,LeadL0246,Healthcare Inc.
+L0247,C_SOC_003,Google Ads,5/7/2024,Qualified,39819,Finance,LeadL0247,Finance Inc.
+L0248,C_DIS_002,LinkedIn,4/21/2024,Qualified,43251,Technology,LeadL0248,Technology Inc.
+L0249,C_PPC_004,LinkedIn,5/8/2024,Converted,27809,Technology,LeadL0249,Technology Inc.
+L0250,C_DIS_006,Google Ads,4/8/2024,Qualified,27588,Retail,LeadL0250,Retail Inc.
+L0251,C_PPC_013,Facebook,4/26/2024,Qualified,2125,Technology,LeadL0251,Technology Inc.
+L0252,C_SOC_010,LinkedIn,4/10/2024,Qualified,41788,Retail,LeadL0252,Retail Inc.
+L0253,C_DIS_007,Facebook,4/27/2024,Lost,21501,Technology,LeadL0253,Technology Inc.
+L0254,C_SOC_019,Facebook,5/18/2024,Converted,5327,Healthcare,LeadL0254,Healthcare Inc.
+L0255,C_PPC_004,LinkedIn,4/30/2024,Converted,29930,Healthcare,LeadL0255,Healthcare Inc.
+L0256,C_SOC_010,LinkedIn,5/16/2024,Lost,25229,Retail,LeadL0256,Retail Inc.
+L0257,C_SOC_008,LinkedIn,5/11/2024,Qualified,9907,Healthcare,LeadL0257,Healthcare Inc.
+L0258,C_PPC_009,Google Ads,5/5/2024,Qualified,6962,Retail,LeadL0258,Retail Inc.
+L0259,C_PPC_013,LinkedIn,5/22/2024,Converted,36104,Healthcare,LeadL0259,Healthcare Inc.
+L0260,C_DIS_012,Facebook,4/24/2024,Open,7285,Finance,LeadL0260,Finance Inc.
+L0261,C_SOC_005,Facebook,5/26/2024,Converted,3655,Retail,LeadL0261,Retail Inc.
+L0262,C_SOC_003,Facebook,4/14/2024,Qualified,45503,Finance,LeadL0262,Finance Inc.
+L0263,C_DIS_014,LinkedIn,4/22/2024,Converted,5215,Finance,LeadL0263,Finance Inc.
+L0264,C_DIS_006,Google Ads,4/13/2024,Lost,18398,Healthcare,LeadL0264,Healthcare Inc.
+L0265,C_SOC_010,LinkedIn,4/17/2024,Converted,11940,Technology,LeadL0265,Technology Inc.
+L0266,C_DIS_014,Google Ads,5/7/2024,Qualified,28326,Healthcare,LeadL0266,Healthcare Inc.
+L0267,C_SOC_003,Facebook,5/24/2024,Qualified,1288,Finance,LeadL0267,Finance Inc.
+L0268,C_PPC_004,Facebook,4/6/2024,Qualified,18578,Healthcare,LeadL0268,Healthcare Inc.
+L0269,C_SOC_003,Google Ads,4/17/2024,Open,9615,Finance,LeadL0269,Finance Inc.
+L0270,C_PPC_001,LinkedIn,5/9/2024,Open,35725,Healthcare,LeadL0270,Healthcare Inc.
+L0271,C_PPC_013,Google Ads,4/10/2024,Converted,6875,Finance,LeadL0271,Finance Inc.
+L0272,C_PPC_017,LinkedIn,4/5/2024,Converted,10672,Finance,LeadL0272,Finance Inc.
+L0273,C_SOC_016,Google Ads,4/3/2024,Qualified,44135,Retail,LeadL0273,Retail Inc.
+L0274,C_DIS_011,Google Ads,4/12/2024,Open,17468,Healthcare,LeadL0274,Healthcare Inc.
+L0275,C_DIS_014,Google Ads,4/26/2024,Open,2726,Retail,LeadL0275,Retail Inc.
+L0276,C_SOC_016,LinkedIn,4/30/2024,Converted,2560,Retail,LeadL0276,Retail Inc.
+L0277,C_SOC_003,Google Ads,4/22/2024,Converted,6883,Healthcare,LeadL0277,Healthcare Inc.
+L0278,C_PPC_013,Google Ads,4/30/2024,Open,5808,Retail,LeadL0278,Retail Inc.
+L0279,C_PPC_001,Google Ads,4/16/2024,Open,7369,Healthcare,LeadL0279,Healthcare Inc.
+L0280,C_DIS_006,Google Ads,5/20/2024,Qualified,8303,Healthcare,LeadL0280,Healthcare Inc.
+L0281,C_PPC_013,Google Ads,5/2/2024,Lost,29572,Retail,LeadL0281,Retail Inc.
+L0282,C_SOC_018,LinkedIn,4/3/2024,Qualified,36142,Retail,LeadL0282,Retail Inc.
+L0283,C_DIS_007,Google Ads,5/25/2024,Qualified,20624,Healthcare,LeadL0283,Healthcare Inc.
+L0284,C_SOC_019,LinkedIn,5/19/2024,Qualified,34873,Technology,LeadL0284,Technology Inc.
+L0285,C_PPC_009,Facebook,4/22/2024,Open,16406,Technology,LeadL0285,Technology Inc.
+L0286,C_DIS_007,Google Ads,4/28/2024,Lost,40454,Technology,LeadL0286,Technology Inc.
+L0287,C_DIS_014,Google Ads,5/13/2024,Open,33714,Technology,LeadL0287,Technology Inc.
+L0288,C_DIS_014,Google Ads,4/11/2024,Open,7240,Finance,LeadL0288,Finance Inc.
+L0289,C_DIS_020,LinkedIn,4/14/2024,Converted,8151,Technology,LeadL0289,Technology Inc.
+L0290,C_SOC_010,Facebook,4/27/2024,Converted,18147,Technology,LeadL0290,Technology Inc.
+L0291,C_PPC_001,Google Ads,5/1/2024,Qualified,17064,Retail,LeadL0291,Retail Inc.
+L0292,C_SOC_016,Facebook,5/23/2024,Lost,34787,Finance,LeadL0292,Finance Inc.
+L0293,C_SOC_019,Facebook,5/16/2024,Lost,2051,Healthcare,LeadL0293,Healthcare Inc.
+L0294,C_PPC_015,Facebook,4/8/2024,Open,49401,Healthcare,LeadL0294,Healthcare Inc.
+L0295,C_SOC_016,Facebook,5/9/2024,Converted,38216,Retail,LeadL0295,Retail Inc.
+L0296,C_SOC_008,Facebook,5/14/2024,Converted,26154,Finance,LeadL0296,Finance Inc.
+L0297,C_SOC_010,Facebook,5/3/2024,Converted,6162,Technology,LeadL0297,Technology Inc.
+L0298,C_PPC_009,Google Ads,4/4/2024,Qualified,18333,Retail,LeadL0298,Retail Inc.
+L0299,C_PPC_013,Google Ads,5/18/2024,Converted,36823,Retail,LeadL0299,Retail Inc.
+L0300,C_SOC_019,Facebook,5/2/2024,Converted,42309,Finance,LeadL0300,Finance Inc.
+L0301,C_SOC_016,Google Ads,4/3/2024,Converted,10444,Technology,LeadL0301,Technology Inc.
+L0302,C_SOC_016,LinkedIn,4/14/2024,Open,8497,Finance,LeadL0302,Finance Inc.
+L0303,C_PPC_004,Facebook,5/20/2024,Open,23845,Technology,LeadL0303,Technology Inc.
+L0304,C_PPC_004,LinkedIn,4/27/2024,Converted,35204,Healthcare,LeadL0304,Healthcare Inc.
+L0305,C_PPC_009,Facebook,4/23/2024,Qualified,32191,Technology,LeadL0305,Technology Inc.
+L0306,C_SOC_016,LinkedIn,5/21/2024,Converted,48840,Retail,LeadL0306,Retail Inc.
+L0307,C_PPC_009,Google Ads,4/8/2024,Qualified,32291,Healthcare,LeadL0307,Healthcare Inc.
+L0308,C_SOC_019,LinkedIn,5/21/2024,Open,20609,Retail,LeadL0308,Retail Inc.
+L0309,C_SOC_018,LinkedIn,4/22/2024,Qualified,31996,Technology,LeadL0309,Technology Inc.
+L0310,C_DIS_020,Facebook,5/9/2024,Lost,46265,Technology,LeadL0310,Technology Inc.
+L0311,C_PPC_001,Google Ads,4/30/2024,Lost,36955,Healthcare,LeadL0311,Healthcare Inc.
+L0312,C_DIS_020,Google Ads,4/12/2024,Lost,1726,Healthcare,LeadL0312,Healthcare Inc.
+L0313,C_SOC_010,LinkedIn,4/7/2024,Converted,35780,Retail,LeadL0313,Retail Inc.
+L0314,C_DIS_006,Google Ads,4/24/2024,Open,21869,Technology,LeadL0314,Technology Inc.
+L0315,C_DIS_020,Facebook,5/26/2024,Converted,8800,Healthcare,LeadL0315,Healthcare Inc.
+L0316,C_DIS_012,Google Ads,4/30/2024,Open,17310,Retail,LeadL0316,Retail Inc.
+L0317,C_DIS_007,Facebook,4/1/2024,Qualified,40004,Technology,LeadL0317,Technology Inc.
+L0318,C_SOC_010,LinkedIn,5/26/2024,Converted,33592,Technology,LeadL0318,Technology Inc.
+L0319,C_DIS_011,LinkedIn,5/19/2024,Qualified,47122,Finance,LeadL0319,Finance Inc.
+L0320,C_DIS_014,Facebook,5/23/2024,Converted,38697,Finance,LeadL0320,Finance Inc.
+L0321,C_DIS_011,Google Ads,5/9/2024,Lost,30023,Finance,LeadL0321,Finance Inc.
+L0322,C_DIS_011,Facebook,4/14/2024,Qualified,37897,Technology,LeadL0322,Technology Inc.
+L0323,C_DIS_002,LinkedIn,4/30/2024,Converted,9306,Finance,LeadL0323,Finance Inc.
+L0324,C_DIS_014,LinkedIn,5/1/2024,Converted,23306,Retail,LeadL0324,Retail Inc.
+L0325,C_DIS_020,LinkedIn,5/24/2024,Converted,49221,Finance,LeadL0325,Finance Inc.
+L0326,C_DIS_006,Facebook,5/21/2024,Qualified,34171,Healthcare,LeadL0326,Healthcare Inc.
+L0327,C_DIS_007,LinkedIn,4/23/2024,Open,28089,Finance,LeadL0327,Finance Inc.
+L0328,C_SOC_008,Facebook,4/23/2024,Converted,42118,Healthcare,LeadL0328,Healthcare Inc.
+L0329,C_SOC_008,LinkedIn,5/16/2024,Qualified,30247,Technology,LeadL0329,Technology Inc.
+L0330,C_PPC_001,Facebook,5/26/2024,Qualified,43915,Finance,LeadL0330,Finance Inc.
+L0331,C_PPC_004,Google Ads,5/22/2024,Qualified,21618,Finance,LeadL0331,Finance Inc.
+L0332,C_SOC_008,LinkedIn,4/21/2024,Qualified,2186,Healthcare,LeadL0332,Healthcare Inc.
+L0333,C_DIS_020,Facebook,4/26/2024,Qualified,9960,Healthcare,LeadL0333,Healthcare Inc.
+L0334,C_SOC_016,Facebook,5/14/2024,Open,37298,Finance,LeadL0334,Finance Inc.
+L0335,C_DIS_006,LinkedIn,4/3/2024,Qualified,4165,Technology,LeadL0335,Technology Inc.
+L0336,C_SOC_005,Facebook,5/26/2024,Lost,42944,Finance,LeadL0336,Finance Inc.
+L0337,C_SOC_019,Google Ads,5/12/2024,Open,11225,Finance,LeadL0337,Finance Inc.
+L0338,C_PPC_001,Facebook,5/13/2024,Qualified,12329,Healthcare,LeadL0338,Healthcare Inc.
+L0339,C_SOC_018,Facebook,4/26/2024,Converted,32940,Retail,LeadL0339,Retail Inc.
+L0340,C_DIS_002,Facebook,5/25/2024,Open,27609,Technology,LeadL0340,Technology Inc.
+L0341,C_DIS_007,Facebook,4/21/2024,Converted,21117,Retail,LeadL0341,Retail Inc.
+L0342,C_SOC_010,Google Ads,5/14/2024,Open,12141,Retail,LeadL0342,Retail Inc.
+L0343,C_DIS_012,Google Ads,4/13/2024,Lost,44505,Finance,LeadL0343,Finance Inc.
+L0344,C_DIS_011,Google Ads,4/28/2024,Converted,15360,Finance,LeadL0344,Finance Inc.
+L0345,C_SOC_003,Facebook,5/3/2024,Qualified,19551,Technology,LeadL0345,Technology Inc.
+L0346,C_SOC_010,LinkedIn,4/28/2024,Qualified,29187,Healthcare,LeadL0346,Healthcare Inc.
+L0347,C_PPC_015,LinkedIn,5/26/2024,Qualified,3694,Finance,LeadL0347,Finance Inc.
+L0348,C_SOC_018,Facebook,4/28/2024,Lost,2318,Retail,LeadL0348,Retail Inc.
+L0349,C_DIS_006,Facebook,5/2/2024,Qualified,36099,Retail,LeadL0349,Retail Inc.
+L0350,C_DIS_006,Facebook,4/24/2024,Qualified,20012,Technology,LeadL0350,Technology Inc.
+L0351,C_PPC_009,Google Ads,5/4/2024,Open,25794,Technology,LeadL0351,Technology Inc.
+L0352,C_DIS_002,Facebook,4/4/2024,Converted,27535,Healthcare,LeadL0352,Healthcare Inc.
+L0353,C_PPC_009,LinkedIn,5/27/2024,Lost,29492,Finance,LeadL0353,Finance Inc.
+L0354,C_DIS_002,Google Ads,5/27/2024,Qualified,21869,Technology,LeadL0354,Technology Inc.
+L0355,C_SOC_016,LinkedIn,4/3/2024,Converted,44434,Retail,LeadL0355,Retail Inc.
+L0356,C_SOC_010,Facebook,4/18/2024,Lost,8936,Retail,LeadL0356,Retail Inc.
+L0357,C_SOC_005,LinkedIn,4/21/2024,Converted,9995,Finance,LeadL0357,Finance Inc.
+L0358,C_DIS_007,LinkedIn,5/9/2024,Converted,30781,Finance,LeadL0358,Finance Inc.
+L0359,C_SOC_010,Facebook,5/16/2024,Qualified,40001,Healthcare,LeadL0359,Healthcare Inc.
+L0360,C_SOC_005,Google Ads,4/29/2024,Qualified,2664,Retail,LeadL0360,Retail Inc.
+L0361,C_SOC_008,Facebook,5/11/2024,Qualified,21233,Retail,LeadL0361,Retail Inc.
+L0362,C_DIS_006,LinkedIn,4/11/2024,Qualified,19566,Retail,LeadL0362,Retail Inc.
+L0363,C_DIS_007,Facebook,4/25/2024,Qualified,41397,Finance,LeadL0363,Finance Inc.
+L0364,C_PPC_017,Google Ads,5/14/2024,Converted,30752,Retail,LeadL0364,Retail Inc.
+L0365,C_PPC_001,Google Ads,4/6/2024,Qualified,27679,Technology,LeadL0365,Technology Inc.
+L0366,C_DIS_020,Google Ads,5/8/2024,Qualified,39390,Retail,LeadL0366,Retail Inc.
+L0367,C_DIS_007,Facebook,5/1/2024,Qualified,2889,Healthcare,LeadL0367,Healthcare Inc.
+L0368,C_DIS_006,Google Ads,4/27/2024,Open,14787,Healthcare,LeadL0368,Healthcare Inc.
+L0369,C_SOC_005,LinkedIn,5/8/2024,Converted,39952,Healthcare,LeadL0369,Healthcare Inc.
+L0370,C_DIS_012,Facebook,4/30/2024,Qualified,47214,Finance,LeadL0370,Finance Inc.
+L0371,C_DIS_012,LinkedIn,5/1/2024,Qualified,49910,Healthcare,LeadL0371,Healthcare Inc.
+L0372,C_DIS_014,Facebook,4/18/2024,Lost,17052,Technology,LeadL0372,Technology Inc.
+L0373,C_DIS_006,Facebook,5/11/2024,Converted,39071,Healthcare,LeadL0373,Healthcare Inc.
+L0374,C_PPC_009,Google Ads,5/11/2024,Converted,22228,Technology,LeadL0374,Technology Inc.
+L0375,C_DIS_006,Facebook,5/3/2024,Qualified,35753,Finance,LeadL0375,Finance Inc.
+L0376,C_PPC_015,Google Ads,5/3/2024,Open,27523,Healthcare,LeadL0376,Healthcare Inc.
+L0377,C_DIS_011,LinkedIn,4/12/2024,Lost,20513,Technology,LeadL0377,Technology Inc.
+L0378,C_PPC_001,Google Ads,5/17/2024,Converted,25269,Retail,LeadL0378,Retail Inc.
+L0379,C_DIS_020,LinkedIn,4/28/2024,Qualified,3908,Retail,LeadL0379,Retail Inc.
+L0380,C_PPC_017,Google Ads,5/12/2024,Converted,5730,Retail,LeadL0380,Retail Inc.
+L0381,C_SOC_008,Facebook,4/5/2024,Qualified,10300,Finance,LeadL0381,Finance Inc.
+L0382,C_SOC_005,Facebook,5/2/2024,Qualified,22949,Finance,LeadL0382,Finance Inc.
+L0383,C_SOC_018,Facebook,4/18/2024,Qualified,11383,Healthcare,LeadL0383,Healthcare Inc.
+L0384,C_SOC_003,Facebook,5/2/2024,Qualified,40667,Retail,LeadL0384,Retail Inc.
+L0385,C_DIS_002,Facebook,4/27/2024,Converted,32296,Technology,LeadL0385,Technology Inc.
+L0386,C_SOC_005,Google Ads,4/27/2024,Converted,34021,Healthcare,LeadL0386,Healthcare Inc.
+L0387,C_DIS_014,Facebook,5/23/2024,Open,45751,Healthcare,LeadL0387,Healthcare Inc.
+L0388,C_DIS_012,LinkedIn,5/3/2024,Qualified,13989,Retail,LeadL0388,Retail Inc.
+L0389,C_SOC_003,Facebook,5/4/2024,Qualified,15360,Finance,LeadL0389,Finance Inc.
+L0390,C_SOC_008,LinkedIn,4/7/2024,Qualified,44794,Technology,LeadL0390,Technology Inc.
+L0391,C_DIS_012,Google Ads,5/24/2024,Qualified,49700,Technology,LeadL0391,Technology Inc.
+L0392,C_PPC_015,LinkedIn,5/17/2024,Qualified,19716,Retail,LeadL0392,Retail Inc.
+L0393,C_SOC_016,LinkedIn,5/14/2024,Lost,41634,Healthcare,LeadL0393,Healthcare Inc.
+L0394,C_DIS_012,Facebook,4/6/2024,Converted,40175,Technology,LeadL0394,Technology Inc.
+L0395,C_DIS_011,Google Ads,4/5/2024,Open,41065,Technology,LeadL0395,Technology Inc.
+L0396,C_SOC_003,Google Ads,5/14/2024,Converted,18554,Healthcare,LeadL0396,Healthcare Inc.
+L0397,C_SOC_008,Facebook,4/4/2024,Qualified,27487,Technology,LeadL0397,Technology Inc.
+L0398,C_SOC_019,Facebook,5/27/2024,Converted,43835,Technology,LeadL0398,Technology Inc.
+L0399,C_PPC_009,Facebook,4/20/2024,Qualified,19750,Finance,LeadL0399,Finance Inc.
+L0400,C_SOC_005,Facebook,4/1/2024,Qualified,16926,Finance,LeadL0400,Finance Inc.
+L0401,C_SOC_018,Google Ads,4/25/2024,Open,32224,Finance,LeadL0401,Finance Inc.
+L0402,C_DIS_002,LinkedIn,4/28/2024,Qualified,23829,Retail,LeadL0402,Retail Inc.
+L0403,C_PPC_009,Google Ads,4/15/2024,Open,10183,Finance,LeadL0403,Finance Inc.
+L0404,C_PPC_013,Facebook,5/24/2024,Open,32652,Finance,LeadL0404,Finance Inc.
+L0405,C_SOC_018,Facebook,5/12/2024,Converted,47828,Technology,LeadL0405,Technology Inc.
+L0406,C_PPC_001,Facebook,5/15/2024,Open,48940,Technology,LeadL0406,Technology Inc.
+L0407,C_PPC_009,Facebook,4/17/2024,Lost,22683,Technology,LeadL0407,Technology Inc.
+L0408,C_DIS_020,Facebook,5/4/2024,Qualified,45066,Retail,LeadL0408,Retail Inc.
+L0409,C_PPC_009,Google Ads,4/1/2024,Converted,8866,Finance,LeadL0409,Finance Inc.
+L0410,C_SOC_010,Google Ads,4/15/2024,Qualified,40562,Healthcare,LeadL0410,Healthcare Inc.
+L0411,C_SOC_003,Google Ads,4/28/2024,Open,3630,Healthcare,LeadL0411,Healthcare Inc.
+L0412,C_PPC_013,Google Ads,4/13/2024,Converted,2554,Finance,LeadL0412,Finance Inc.
+L0413,C_SOC_019,LinkedIn,4/16/2024,Converted,28054,Finance,LeadL0413,Finance Inc.
+L0414,C_PPC_004,LinkedIn,5/5/2024,Lost,5072,Finance,LeadL0414,Finance Inc.
+L0415,C_DIS_020,LinkedIn,4/11/2024,Qualified,8703,Technology,LeadL0415,Technology Inc.
+L0416,C_PPC_004,Google Ads,4/13/2024,Open,15145,Retail,LeadL0416,Retail Inc.
+L0417,C_PPC_013,Facebook,4/10/2024,Open,38745,Retail,LeadL0417,Retail Inc.
+L0418,C_PPC_001,LinkedIn,4/9/2024,Converted,4818,Finance,LeadL0418,Finance Inc.
+L0419,C_DIS_014,Facebook,5/20/2024,Open,40943,Retail,LeadL0419,Retail Inc.
+L0420,C_PPC_004,Google Ads,5/4/2024,Converted,22995,Technology,LeadL0420,Technology Inc.
+L0421,C_DIS_020,Google Ads,4/20/2024,Open,15052,Retail,LeadL0421,Retail Inc.
+L0422,C_PPC_001,Facebook,4/13/2024,Open,48604,Healthcare,LeadL0422,Healthcare Inc.
+L0423,C_PPC_015,Facebook,5/27/2024,Qualified,25143,Finance,LeadL0423,Finance Inc.
+L0424,C_PPC_015,Facebook,4/6/2024,Qualified,38806,Retail,LeadL0424,Retail Inc.
+L0425,C_DIS_007,Facebook,5/27/2024,Converted,19364,Finance,LeadL0425,Finance Inc.
+L0426,C_SOC_016,LinkedIn,5/17/2024,Converted,41624,Technology,LeadL0426,Technology Inc.
+L0427,C_SOC_018,Facebook,5/17/2024,Lost,30728,Healthcare,LeadL0427,Healthcare Inc.
+L0428,C_SOC_018,Google Ads,4/9/2024,Converted,41929,Healthcare,LeadL0428,Healthcare Inc.
+L0429,C_DIS_011,LinkedIn,4/10/2024,Lost,20822,Finance,LeadL0429,Finance Inc.
+L0430,C_PPC_017,LinkedIn,5/13/2024,Qualified,3509,Technology,LeadL0430,Technology Inc.
+L0431,C_PPC_017,Google Ads,5/5/2024,Converted,45006,Technology,LeadL0431,Technology Inc.
+L0432,C_SOC_008,Facebook,5/20/2024,Converted,48222,Healthcare,LeadL0432,Healthcare Inc.
+L0433,C_PPC_001,LinkedIn,5/16/2024,Qualified,45140,Finance,LeadL0433,Finance Inc.
+L0434,C_DIS_014,Facebook,4/19/2024,Qualified,31471,Finance,LeadL0434,Finance Inc.
+L0435,C_PPC_017,Facebook,5/15/2024,Converted,13672,Technology,LeadL0435,Technology Inc.
+L0436,C_SOC_003,LinkedIn,4/4/2024,Lost,31605,Finance,LeadL0436,Finance Inc.
+L0437,C_DIS_002,Facebook,5/27/2024,Qualified,11200,Retail,LeadL0437,Retail Inc.
+L0438,C_SOC_019,Google Ads,4/12/2024,Qualified,47008,Healthcare,LeadL0438,Healthcare Inc.
+L0439,C_SOC_008,LinkedIn,5/3/2024,Qualified,1402,Healthcare,LeadL0439,Healthcare Inc.
+L0440,C_DIS_012,Google Ads,5/15/2024,Lost,44511,Healthcare,LeadL0440,Healthcare Inc.
+L0441,C_PPC_009,LinkedIn,5/14/2024,Qualified,44664,Finance,LeadL0441,Finance Inc.
+L0442,C_DIS_014,Facebook,5/6/2024,Converted,24329,Finance,LeadL0442,Finance Inc.
+L0443,C_DIS_006,Facebook,5/26/2024,Qualified,23260,Technology,LeadL0443,Technology Inc.
+L0444,C_SOC_008,Facebook,4/2/2024,Qualified,20812,Finance,LeadL0444,Finance Inc.
+L0445,C_PPC_015,Google Ads,5/16/2024,Open,16164,Technology,LeadL0445,Technology Inc.
+L0446,C_SOC_008,Facebook,5/17/2024,Qualified,12196,Retail,LeadL0446,Retail Inc.
+L0447,C_SOC_019,Facebook,4/11/2024,Qualified,26176,Technology,LeadL0447,Technology Inc.
+L0448,C_PPC_004,LinkedIn,4/22/2024,Open,16086,Finance,LeadL0448,Finance Inc.
+L0449,C_SOC_008,LinkedIn,4/21/2024,Qualified,6887,Technology,LeadL0449,Technology Inc.
+L0450,C_DIS_012,LinkedIn,4/9/2024,Qualified,45527,Finance,LeadL0450,Finance Inc.
+L0451,C_DIS_007,LinkedIn,4/30/2024,Lost,3493,Technology,LeadL0451,Technology Inc.
+L0452,C_PPC_017,Facebook,5/17/2024,Lost,10789,Finance,LeadL0452,Finance Inc.
+L0453,C_SOC_008,Facebook,4/10/2024,Qualified,42462,Healthcare,LeadL0453,Healthcare Inc.
+L0454,C_PPC_001,Facebook,5/17/2024,Qualified,14099,Finance,LeadL0454,Finance Inc.
+L0455,C_PPC_013,Facebook,4/20/2024,Open,27954,Retail,LeadL0455,Retail Inc.
+L0456,C_SOC_005,Google Ads,5/1/2024,Qualified,25240,Finance,LeadL0456,Finance Inc.
+L0457,C_SOC_018,Google Ads,5/10/2024,Qualified,5741,Healthcare,LeadL0457,Healthcare Inc.
+L0458,C_PPC_017,Google Ads,4/18/2024,Converted,2237,Healthcare,LeadL0458,Healthcare Inc.
+L0459,C_SOC_019,Google Ads,4/18/2024,Qualified,23444,Finance,LeadL0459,Finance Inc.
+L0460,C_DIS_007,Google Ads,5/20/2024,Open,27902,Technology,LeadL0460,Technology Inc.
+L0461,C_DIS_002,Facebook,5/12/2024,Qualified,4956,Technology,LeadL0461,Technology Inc.
+L0462,C_SOC_005,LinkedIn,5/1/2024,Qualified,35300,Retail,LeadL0462,Retail Inc.
+L0463,C_SOC_005,LinkedIn,5/19/2024,Qualified,2111,Healthcare,LeadL0463,Healthcare Inc.
+L0464,C_SOC_003,Facebook,4/27/2024,Qualified,27393,Technology,LeadL0464,Technology Inc.
+L0465,C_DIS_007,Facebook,4/28/2024,Qualified,42460,Healthcare,LeadL0465,Healthcare Inc.
+L0466,C_DIS_006,Facebook,5/8/2024,Converted,29824,Retail,LeadL0466,Retail Inc.
+L0467,C_PPC_017,LinkedIn,4/20/2024,Converted,9787,Technology,LeadL0467,Technology Inc.
+L0468,C_DIS_011,Facebook,4/3/2024,Qualified,17033,Healthcare,LeadL0468,Healthcare Inc.
+L0469,C_SOC_008,Facebook,4/16/2024,Open,41175,Healthcare,LeadL0469,Healthcare Inc.
+L0470,C_DIS_011,Facebook,4/5/2024,Qualified,11142,Healthcare,LeadL0470,Healthcare Inc.
+L0471,C_DIS_020,LinkedIn,4/25/2024,Qualified,40103,Retail,LeadL0471,Retail Inc.
+L0472,C_PPC_013,Google Ads,5/3/2024,Lost,15863,Technology,LeadL0472,Technology Inc.
+L0473,C_DIS_007,Google Ads,4/24/2024,Qualified,2612,Technology,LeadL0473,Technology Inc.
+L0474,C_DIS_020,Facebook,5/20/2024,Open,39831,Retail,LeadL0474,Retail Inc.
+L0475,C_SOC_010,LinkedIn,5/22/2024,Converted,6985,Retail,LeadL0475,Retail Inc.
+L0476,C_SOC_016,Facebook,4/14/2024,Qualified,35479,Retail,LeadL0476,Retail Inc.
+L0477,C_PPC_004,Google Ads,5/18/2024,Qualified,21043,Finance,LeadL0477,Finance Inc.
+L0478,C_PPC_017,Facebook,5/17/2024,Converted,12047,Finance,LeadL0478,Finance Inc.
+L0479,C_SOC_018,LinkedIn,5/26/2024,Qualified,2674,Healthcare,LeadL0479,Healthcare Inc.
+L0480,C_DIS_011,Google Ads,5/9/2024,Qualified,30817,Technology,LeadL0480,Technology Inc.
+L0481,C_DIS_002,LinkedIn,5/24/2024,Open,32163,Retail,LeadL0481,Retail Inc.
+L0482,C_SOC_010,LinkedIn,4/11/2024,Qualified,3005,Retail,LeadL0482,Retail Inc.
+L0483,C_SOC_016,Google Ads,5/23/2024,Lost,45321,Technology,LeadL0483,Technology Inc.
+L0484,C_DIS_011,Google Ads,4/7/2024,Open,31343,Healthcare,LeadL0484,Healthcare Inc.
+L0485,C_SOC_016,Facebook,5/5/2024,Converted,8039,Finance,LeadL0485,Finance Inc.
+L0486,C_SOC_005,Google Ads,5/8/2024,Converted,38936,Technology,LeadL0486,Technology Inc.
+L0487,C_PPC_001,LinkedIn,5/10/2024,Lost,23612,Technology,LeadL0487,Technology Inc.
+L0488,C_SOC_010,LinkedIn,5/3/2024,Qualified,45800,Finance,LeadL0488,Finance Inc.
+L0489,C_SOC_019,Facebook,4/2/2024,Converted,36518,Technology,LeadL0489,Technology Inc.
+L0490,C_DIS_007,Facebook,5/25/2024,Converted,4146,Technology,LeadL0490,Technology Inc.
+L0491,C_SOC_008,Google Ads,5/25/2024,Qualified,35649,Technology,LeadL0491,Technology Inc.
+L0492,C_PPC_017,Facebook,4/5/2024,Open,13720,Healthcare,LeadL0492,Healthcare Inc.
+L0493,C_PPC_009,Facebook,5/14/2024,Qualified,1518,Healthcare,LeadL0493,Healthcare Inc.
+L0494,C_DIS_006,Facebook,4/17/2024,Converted,42677,Finance,LeadL0494,Finance Inc.
+L0495,C_SOC_019,Google Ads,5/16/2024,Qualified,20363,Technology,LeadL0495,Technology Inc.
+L0496,C_PPC_009,Facebook,5/17/2024,Converted,33209,Technology,LeadL0496,Technology Inc.
+L0497,C_PPC_004,Facebook,5/18/2024,Qualified,3418,Retail,LeadL0497,Retail Inc.
+L0498,C_DIS_007,Google Ads,5/26/2024,Open,42361,Retail,LeadL0498,Retail Inc.
+L0499,C_DIS_020,Facebook,5/20/2024,Qualified,8103,Finance,LeadL0499,Finance Inc.
+L0500,C_DIS_002,LinkedIn,4/13/2024,Qualified,11590,Technology,LeadL0500,Technology Inc.
